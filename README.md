@@ -7,12 +7,12 @@ This repository contains the development infrastructure for the prototype. The A
 ## Specification
 
 - [The Game Prompt](PROMPT.md) — the instructions intended for the Agent.
-- [Complete design document](docs/design.md) — the Prompt, implementation principles, provisional Seed, and possible multiplayer extension.
+- [Complete design document](docs/design.md) — the Prompt, implementation principles, Seed 1, and possible multiplayer extension.
 - [Prototype setup](docs/setup.md) — local runtime setup.
 
 ## Status
 
-Initial repository scaffold. The Agent runtime, game bridge, voice interface, and computational budget enforcement are not yet implemented or tested.
+Initial repository scaffold. The prototype uses an existing ChatGPT Project with Work mode and Codex where appropriate. The game bridge, voice integration, lifecycle and computational budget enforcement are not yet implemented or tested.
 
 ## Development
 
