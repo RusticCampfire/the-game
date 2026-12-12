@@ -93,13 +93,19 @@ The Agent Environment provides the Player with the means to manage these aspects
 
 ### Cognition and Agent Environment
 
-OpenClaw serves as the Agent Environment, with Codex operating as its native cognitive runtime. OpenClaw provides persistent identity, personality, memory, workspace, scheduling and event-driven activation.
+The Game initially uses the existing ChatGPT Project as its Agent Environment, with Work mode providing access to its accumulated context and available tools. Codex may be used directly for development or programmatic integration where appropriate.
 
-Codex operates within this environment, accessing the Agent's instructions, personality, memory and implementation of The Game. Together, they constitute a single Agent.
+The Agent maintains its personality, Diary, memory and implementation of The Game in a dedicated persistent workspace. These are shared by the Agent's operational capabilities where access is available. The Agent is initialized manually and creates the Seed.
 
-The Agent is initialized manually, establishes its environment and creates the Seed. Subsequently, it operates in the background, schedules its own activities and is activated whenever The Game is started.
+The prototype should establish communication between the running game and the Agent, including voice interaction, gameplay observations and actions. Scheduled activities and activation when The Game is started should be implemented where supported, within the Player's computational budget. The integration and resource enforcement must be verified experimentally.
 
-## Provisional Seed
+## Seed
+
+### Seed 1
+
+Create a Seed inspired by The Room, with somewhat less emphasis on puzzles and slightly more emphasis on adventure and exploration. Preserve the atmosphere, the sense of mystery and the pleasure of discovery.
+
+Graphics may be as simple as those of Minecraft or Roblox.
 
 ## Possible multiplayer extension
 
